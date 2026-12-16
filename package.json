@@ -1,6 +1,6 @@
 {
   "name": "@fssrepository/myscoutee-qa",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "Shared MyScoutee manual-QA launchers, provider fixtures and matrix tools.",
   "type": "module",
   "license": "AGPL-3.0-only",

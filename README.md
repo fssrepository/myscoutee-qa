@@ -49,7 +49,7 @@ defaulting to the sibling QA checkout).
 Version and tag are independent of application/E2E releases. A `v1.4.6`-style
 tag matching `package.json` triggers the existing release workflow pattern:
 source/helper checks, tarball creation, GitHub Packages publication, integrity
-verification and a GitHub release with the tarball and checksum.
+verification.
 Use `npm pack --ignore-scripts --pack-destination build/repository` to prepare
 a local package. The `build` directory is ignored.
 
